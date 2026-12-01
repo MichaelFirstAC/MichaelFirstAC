@@ -1,4 +1,4 @@
-# Hi there, I'm MichaelFirstAC 👋
+# Hello. Call Me Michael.
 
 <p align="center">
   <img src="ado2wp.jpg" alt="MichaelFirstAC Banner" width="100%" />
