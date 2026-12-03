@@ -10,7 +10,7 @@
 
 > *"I slept, with the poets lips as my pillow."*
 
-I'm a **Computer Science** student at **Binus University**, Jakarta 🇮🇩 — passionate about building things across Game Development, Web Development, and App Development. I enjoy turning complex ideas into clean, working software.
+I'm a **Computer Science** student at **Binus University**, Jakarta 🇮🇩 — passionate about building things across Game Development, Web Development, and App Development, with side interests in Machine Learning / Computational Biology and Cybersecurity. I enjoy turning complex ideas into clean, working software.
 
 ---
 
@@ -67,6 +67,42 @@ I'm a **Computer Science** student at **Binus University**, Jakarta 🇮🇩 —
 <p align="center">
   <sub>Explore my projects, skills, experience, and more — all in one place.</sub>
 </p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Personal-Website-Nocturne](https://github.com/MichaelFirstAC/Personal-Website-Nocturne) | Personal website showcasing my CV and frontend skills | TypeScript |
+| [Gothic-3D-Chess-Game](https://github.com/MichaelFirstAC/Gothic-3D-Chess-Game) | 3D gothic-themed chess game | Vite, Three.js, JavaScript |
+| [CPU-Scheduling-Simulation](https://github.com/MichaelFirstAC/CPU-Scheduling-Simulation) | Animated, editable, deployable CPU scheduling simulator | TypeScript |
+| [Sequence-Aware-GNN](https://github.com/MichaelFirstAC/Sequence-Aware-GNN) | GCN link prediction for protein-protein interactions using ESM-2 embeddings and sequence features, compared against structure-only baselines (PrimeKG, STRING) | Python, PyTorch |
+| [Drug-Repurposing-using-Graph-Neural-Networks](https://github.com/MichaelFirstAC/Drug-Repurposing-using-Graph-Neural-Networks) | Drug repurposing with graph neural networks | Python |
+| [Archipelago-Gossip-Consensus](https://github.com/MichaelFirstAC/Archipelago-Gossip-Consensus) | Gossip consensus experiment with 5 AI agents on a simulated network with latency and packet drops | Python |
+| [Software-Engineering-Terserah-Smart-City](https://github.com/MichaelFirstAC/Software-Engineering-Terserah-Smart-City) | Software Engineering final project: Terserah Smart City | HTML |
+| [TreasureKeeper](https://github.com/MichaelFirstAC/TreasureKeeper) | Expense tracker web app (HCI final project) | JavaScript |
+| [3D-Solar-System-using-Three.js](https://github.com/MichaelFirstAC/3D-Solar-System-using-Three.js) | Solar system simulation in the browser | Three.js |
+| [A-WITCH-S-HELL](https://github.com/MichaelFirstAC/A-WITCH-S-HELL) | Endless bullet-hell game | Python, Pygame |
+
+## 📚 More From My Studies
+
+**🔐 Cybersecurity & Networking**
+- [Ethical-Hacking-Pentest-Report](https://github.com/MichaelFirstAC/Ethical-Hacking-Pentest-Report) — penetration testing report
+- [Network-Forensics-Final-Report](https://github.com/MichaelFirstAC/Network-Forensics-Final-Report) and [PCAP-Analysis-Report](https://github.com/MichaelFirstAC/PCAP-Analysis-Report) — network forensics and packet capture analysis
+- [Kali-Linux-Installation-Documentation](https://github.com/MichaelFirstAC/Kali-Linux-Installation-Documentation) — step-by-step Kali Linux 2025.1 install guide
+
+**🧬 Computational Biology, Physics & Compilers**
+- [Phylogenetic-UPGMA](https://github.com/MichaelFirstAC/Phylogenetic-UPGMA) and [Transcription-Computational-Biology](https://github.com/MichaelFirstAC/Transcription-Computational-Biology)
+- Computational Physics weekly notebooks: [W1](https://github.com/MichaelFirstAC/Comp-Phys-W1), [W2](https://github.com/MichaelFirstAC/Comp-Phys-W2), [W3](https://github.com/MichaelFirstAC/Comp-Phys-W3), [W4](https://github.com/MichaelFirstAC/Comp-Phys-W4), [W5](https://github.com/MichaelFirstAC/Comp-Phys-W5)
+- [Lexical-Scanner](https://github.com/MichaelFirstAC/Lexical-Scanner) — compilation techniques
+
+**🌐 Web Application Development (WADS)**
+- [To-do-list-app](https://github.com/MichaelFirstAC/To-do-list-app), [Assignment-Log-Book-App](https://github.com/MichaelFirstAC/Assignment-Log-Book-App), [quiz-wads-02](https://github.com/MichaelFirstAC/quiz-wads-02), plus weekly labs and assignments (W3, W4, W5, W10)
+
+**🧠 Algorithms, Data & Databases**
+- [MovieCatalog](https://github.com/MichaelFirstAC/MovieCatalog) (data science), [ImageCompressor](https://github.com/MichaelFirstAC/ImageCompressor) (algorithm design & analysis), [EventManager](https://github.com/MichaelFirstAC/EventManager) (database technology)
+- [Maze-Maker-Solver](https://github.com/MichaelFirstAC/Maze-Maker-Solver), [DS-Tower-of-Hanoi](https://github.com/MichaelFirstAC/DS-Tower-of-Hanoi) (Java), [Dimac-9th-Krus-Prim-Algorithm](https://github.com/MichaelFirstAC/Dimac-9th-Krus-Prim-Algorithm) (Kruskal & Prim)
 
 ---
 
