@@ -1,4 +1,4 @@
-# Hello. Call Me Michael.
+# Hello, call me Michael
 
 <p align="center">
   <img src="ado2wp.jpg" alt="MichaelFirstAC Banner" width="100%" />
